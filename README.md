@@ -1,5 +1,12 @@
 # Adaptive Chern Self-Healing Conductance Law
 
+
+<!-- HERO_ANIMATION:BEGIN -->
+![Adaptive Chern self-healing conductance law](images/adaptive_chern_self_healing.gif)
+
+_Hero animation: **Adaptive Chern self-healing conductance law**. [Download high-resolution MP4](images/adaptive_chern_self_healing.mp4)._
+<!-- HERO_ANIMATION:END -->
+
 **ID:** `eq-adaptive-chern-self-healing-conductance-law`  
 **Tier:** derived  
 **Score:** 81  
